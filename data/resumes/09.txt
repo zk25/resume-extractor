@@ -3,9 +3,9 @@ arjun.nair@example.com | +91 98444 55667
 
 Experience
 
-Cloud Support Associate, SkyRoute IT, Jan 2021 – Jun 2022
+Cloud Support Associate, SkyRoute IT, 01/2021 – 06/2022
 Monitored cloud resources and helped resolve infrastructure support tickets.
-Cloud Engineer, NimbusStack, Jul 2022 – Present
+Cloud Engineer, NimbusStack, 07/2022 – till date
 Automates deployments and manages containerized services in cloud environments.
 
 Education

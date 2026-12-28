@@ -3,9 +3,9 @@ sana.qureshi@example.com | +91 98111 22334
 
 Experience
 
-NLP Engineer, WordSpring Technologies, Jan 2021 – Aug 2023
+NLP Engineer, WordSpring Technologies, 2021 – 2023
 Built text classification pipelines and cleaned datasets for language processing tasks.
-Generative AI Engineer, PromptWorks Studio, Sep 2023 – Present
+Generative AI Engineer, PromptWorks Studio, 2023 – Present
 Develops LLM-powered document assistants and evaluates retrieval-based responses.
 
 Education

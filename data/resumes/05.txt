@@ -4,12 +4,11 @@ rohan.mehta@example.com | +91 98770 45612
 Experience
 
 Junior Data Engineer, Riverbend Data, Mar 2020 – Feb 2022
-Built data extraction scripts and maintained scheduled data processing jobs.
+Built data extraction scripts in Python and SQL and maintained scheduled jobs on Linux.
 Data Engineer, Summit Cloud Services, Mar 2022 – Present
-Develops ETL pipelines and processes large datasets using cloud-based tools.
+Develops ETL pipelines with Apache Spark on AWS and packages them with Docker.
 
 Education
 
 B.E. in Computer Engineering, Central Engineering College, 2019
 
-Skills: Python, SQL, Apache Spark, PySpark, AWS, Docker, Git, Linux

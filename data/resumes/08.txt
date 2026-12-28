@@ -1,15 +1,11 @@
 Ishita Sen
 ishita.sen@example.com | +91 98333 44556
 
-Experience
-
-Business Intelligence Analyst, MarketLens, Apr 2020 – Sep 2022
-Prepared recurring reports and visualized operational metrics for business teams.
-BI Developer, InsightGrid, Oct 2022 – Present
-Maintains dashboards and combines data from multiple sources for analysis.
+Projects
+Sales Dashboard: built a Power BI dashboard on a public retail dataset.
+Customer Churn Analysis: used Python and SQL to find why customers leave.
 
 Education
+BBA in Business Analytics, Eastshore University, 2025
 
-BBA in Business Analytics, Eastshore University, 2019
-
-Skills: SQL, Power BI, Tableau, Excel, Python, Data Analysis, PostgreSQL
+Skills: SQL, Power BI, Tableau, Excel, Python, Data Analysis
