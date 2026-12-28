@@ -3,6 +3,8 @@ dev.patel@example.com | +91 98222 33445
 
 Experience
 
+Software Engineering Intern, CodeHarbor, Jan 2019 – Jun 2019
+Fixed small bugs and wrote unit tests.
 Software Developer, CodeHarbor, Jul 2019 – Dec 2021
 Implemented application features and fixed bugs in a team-based development environment.
 Backend Engineer, AppForge Technologies, Jan 2022 – Present
