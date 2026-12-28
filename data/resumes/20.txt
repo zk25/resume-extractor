@@ -1,0 +1,15 @@
+Ayesha Khan
+ayesha.khan@example.com | +91 98500 67676
+
+Experience
+
+Data Visualization Analyst, ChartPoint, Feb 2021 – Jul 2022
+Designed dashboards to communicate sales and customer trends.
+Analytics Consultant, ClearView Insights, Aug 2022 – Present
+Combines datasets and presents analysis to support business decisions.
+
+Education
+
+B.Sc. in Mathematics, Crescent University, 2020
+
+Skills: Python, SQL, Tableau, Power BI, Pandas, Excel, Data Analysis

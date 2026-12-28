@@ -1,0 +1,15 @@
+Meera Iyer
+meera.iyer@example.com | +91 98123 45670
+
+Experience
+
+Data Analyst, BluePeak Analytics, Feb 2020 – Jul 2022
+Created SQL reports and Power BI dashboards to track sales and business performance.
+Senior Data Analyst, Northstar Retail, Aug 2022 – Present
+Automated data cleaning workflows and prepared monthly business insights for management.
+
+Education
+
+B.Sc. in Statistics, Lakeview College, 2019
+
+Skills: Python, SQL, Pandas, Data Analysis, Power BI, Excel, Tableau

@@ -1,0 +1,15 @@
+Neha Kapoor
+neha.kapoor@example.com | +91 98989 10101
+
+Experience
+
+Mobile App Developer, PocketLabs, Mar 2020 – Aug 2022
+Developed and tested mobile application screens and integrated API services.
+Mobile Software Engineer, AppTrail, Sep 2022 – Present
+Maintains mobile features and works with product teams to improve app stability.
+
+Education
+
+B.Tech in Computer Science, Oakridge Institute, 2019
+
+Skills: Kotlin, Java, Swift, Python, Git, SQL, Android

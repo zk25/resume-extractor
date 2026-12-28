@@ -1,0 +1,15 @@
+Kabir Verma
+kabir.verma@example.com | +91 98220 12345
+
+Experience
+
+Python Developer, SoftBridge Labs, Jun 2021 – Dec 2022
+Developed backend scripts and REST APIs for internal business applications.
+Software Engineer, CloudNest Systems, Jan 2023 – Present
+Maintains web services and works with databases to improve application performance.
+
+Education
+
+B.Tech in Information Technology, Western Institute of Technology, 2021
+
+Skills: Python, JavaScript, SQL, Flask, FastAPI, Git, Docker, PostgreSQL

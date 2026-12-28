@@ -1,0 +1,15 @@
+Manav Sethi
+manav.sethi@example.com | +91 98600 78787
+
+Experience
+
+ML Engineer, ForecastForge, May 2020 – Dec 2022
+Trained forecasting and classification models using historical business data.
+Senior ML Engineer, ForecastForge, Jan 2023 – Present
+Improves model pipelines and monitors prediction quality after deployment.
+
+Education
+
+M.S. in Computer Science, Lakeside University, 2020
+
+Skills: Python, Machine Learning, Scikit-learn, XGBoost, TensorFlow, SQL, Docker

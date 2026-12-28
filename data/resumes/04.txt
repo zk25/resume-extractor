@@ -1,0 +1,15 @@
+Ananya Rao
+ananya.rao@example.com | +91 98900 11223
+
+Experience
+
+Computer Vision Intern, VisionCraft AI, May 2022 – Oct 2022
+Prepared image datasets and tested object detection models for quality inspection.
+Computer Vision Engineer, PixelWorks Technologies, Nov 2022 – Present
+Trains and evaluates image classification models and optimizes inference pipelines.
+
+Education
+
+M.Tech in Artificial Intelligence, Metro Technical University, 2022
+
+Skills: Python, Computer Vision, OpenCV, PyTorch, TensorFlow, YOLO, NumPy

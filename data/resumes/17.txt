@@ -1,0 +1,15 @@
+Aditya Kulkarni
+aditya.kulkarni@example.com | +91 98200 34343
+
+Experience
+
+ETL Developer, DataLane Consulting, Apr 2020 – Mar 2022
+Created SQL transformations and maintained scheduled data workflows.
+Analytics Engineer, DataLane Consulting, Apr 2022 – Present
+Builds reusable data models and validates reporting datasets.
+
+Education
+
+B.E. in Information Technology, Pioneer Engineering College, 2019
+
+Skills: SQL, Python, ETL, Apache Spark, dbt, AWS, Git

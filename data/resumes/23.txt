@@ -1,0 +1,15 @@
+Siddharth Roy
+siddharth.roy@example.com | +91 98800 90909
+
+Experience
+
+Computer Vision Developer, ImageAxis, Jan 2022 – Sep 2023
+Prepared image datasets and developed models for defect detection.
+Computer Vision Engineer, InspectAI, Oct 2023 – Present
+Optimizes inference pipelines and deploys vision models for industrial inspection.
+
+Education
+
+B.Tech in Electronics and Communication, Eastland Institute, 2021
+
+Skills: Python, OpenCV, PyTorch, Computer Vision, Deep Learning, NumPy, Docker

@@ -1,0 +1,15 @@
+Pooja Reddy
+pooja.reddy@example.com | +91 98900 01010
+
+Experience
+
+Reporting Analyst, FinScope Services, Jun 2019 – Dec 2021
+Prepared financial reports and reconciled information from multiple spreadsheets.
+Data Analyst, FinScope Services, Jan 2022 – Present
+Uses SQL and dashboards to track operational metrics and identify data issues.
+
+Education
+
+B.Com in Finance, Meridian College, 2018
+
+Skills: SQL, Excel, Python, Power BI, Tableau, MySQL

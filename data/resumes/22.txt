@@ -1,0 +1,15 @@
+Diya Chatterjee
+diya.chatterjee@example.com | +91 98700 89898
+
+Experience
+
+Technical Support Engineer, HelpDesk One, Mar 2020 – Jan 2022
+Investigated software issues and documented solutions for customer support teams.
+Systems Engineer, HelpDesk One, Feb 2022 – Present
+Automates routine support tasks and maintains Linux-based systems.
+
+Education
+
+BCA, Newtown College, 2019
+
+Skills: Python, Linux, SQL, JavaScript, Git, AWS

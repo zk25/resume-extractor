@@ -1,0 +1,15 @@
+Tara Mukherjee
+tara.mukherjee@example.com | +91 98555 66778
+
+Experience
+
+Research Assistant, BioCompute Lab, Aug 2020 – May 2022
+Processed research datasets and developed scripts for statistical analysis.
+Machine Learning Associate, NeuralPath Research, Jun 2022 – Present
+Experiments with predictive models and documents model evaluation results.
+
+Education
+
+M.Sc. in Data Science, Riverdale University, 2020
+
+Skills: Python, Machine Learning, Scikit-learn, Pandas, NumPy, Matplotlib, SQL

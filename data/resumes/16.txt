@@ -1,0 +1,15 @@
+Ritika Bose
+ritika.bose@example.com | +91 98100 23232
+
+Experience
+
+AI Research Intern, SmartSignal Lab, Jan 2022 – Jun 2022
+Reviewed research papers and prepared datasets for model experiments.
+AI Engineer, SmartSignal Technologies, Jul 2022 – Present
+Develops neural network prototypes and evaluates model performance.
+
+Education
+
+M.Tech in Data Science, National Technology University, 2022
+
+Skills: Python, Artificial Intelligence, Deep Learning, Neural Networks, PyTorch, TensorFlow

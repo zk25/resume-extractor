@@ -1,0 +1,15 @@
+Vikram Das
+vikram.das@example.com | +91 98000 12121
+
+Experience
+
+Database Administrator, DataKeep Services, Jan 2019 – Apr 2021
+Managed database backups and monitored database availability.
+Database Engineer, CoreData Systems, May 2021 – Present
+Tunes database queries and supports data migration projects.
+
+Education
+
+B.Sc. in Computer Science, Westbridge College, 2018
+
+Skills: SQL, MySQL, PostgreSQL, MongoDB, Python, Linux, AWS

@@ -1,0 +1,15 @@
+Dev Patel
+dev.patel@example.com | +91 98222 33445
+
+Experience
+
+Software Developer, CodeHarbor, Jul 2019 – Dec 2021
+Implemented application features and fixed bugs in a team-based development environment.
+Backend Engineer, AppForge Technologies, Jan 2022 – Present
+Builds APIs and database integrations for customer-facing applications.
+
+Education
+
+B.Tech in Computer Science, Greenfield Institute, 2019
+
+Skills: Java, Python, SQL, PostgreSQL, MongoDB, GitHub, Docker, FastAPI

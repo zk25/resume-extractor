@@ -1,0 +1,15 @@
+Nikhil Joshi
+nikhil.joshi@example.com | +91 98666 77889
+
+Experience
+
+QA Engineer, TestBench Software, Feb 2020 – Nov 2021
+Wrote test cases and reported defects for web application releases.
+Automation Test Engineer, QualityLoop, Dec 2021 – Present
+Maintains automated regression tests and supports continuous integration workflows.
+
+Education
+
+BCA, Hillcrest College, 2019
+
+Skills: Python, Java, Selenium, Git, Linux, SQL, JavaScript

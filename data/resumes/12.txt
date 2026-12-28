@@ -1,0 +1,15 @@
+Priya Menon
+priya.menon@example.com | +91 98777 88990
+
+Experience
+
+Frontend Developer, BrightWeb Studio, Jan 2021 – Dec 2022
+Built responsive web pages and connected frontend components to REST APIs.
+Full Stack Developer, OrbitApps, Jan 2023 – Present
+Develops user interfaces and backend features for small business applications.
+
+Education
+
+B.Tech in Information Technology, Coastal Institute, 2020
+
+Skills: JavaScript, TypeScript, Python, React, HTML, CSS, Node.js, Git

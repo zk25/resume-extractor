@@ -1,0 +1,15 @@
+Yash Thakur
+yash.thakur@example.com | +91 98010 11121
+
+Experience
+
+Junior NLP Developer, TextBridge, Aug 2021 – May 2023
+Built text preprocessing scripts and tested sentiment analysis models.
+NLP Engineer, LanguageLoop AI, Jun 2023 – Present
+Develops document processing workflows and evaluates language models.
+
+Education
+
+B.Tech in Computer Science, Silver Oak Institute, 2021
+
+Skills: Python, NLP, NLTK, spaCy, Hugging Face, Large Language Models, FastAPI

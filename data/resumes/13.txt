@@ -1,0 +1,15 @@
+Farhan Ali
+farhan.ali@example.com | +91 98888 99001
+
+Experience
+
+Data Science Intern, MetricMinds, Jun 2021 – Dec 2021
+Assisted with data preparation and exploratory analysis for customer datasets.
+Data Scientist, MetricMinds, Jan 2022 – Present
+Builds classification models and communicates findings through visual reports.
+
+Education
+
+M.Sc. in Applied Mathematics, North City University, 2021
+
+Skills: Python, Machine Learning, Scikit-learn, Pandas, SQL, Matplotlib, XGBoost

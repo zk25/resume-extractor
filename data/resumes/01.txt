@@ -1,0 +1,15 @@
+Aarav Sharma
+aarav.sharma@example.com | +91 98765 43210
+
+Experience
+
+Machine Learning Engineer, TechVision Solutions, Jan 2021 – Mar 2023
+Developed YOLO-based computer vision models for object detection and image classification.
+AI Engineer, DataNext Technologies, Apr 2023 – Present
+Built deep learning models for automated inspection and deployed solutions using Python and PyTorch.
+
+Education
+
+B.Tech in Computer Science, ABC Institute of Technology, 2020
+
+Skills: Python, Machine Learning, Deep Learning, Computer Vision, PyTorch, TensorFlow, OpenCV, SQL
