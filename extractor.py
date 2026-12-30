@@ -117,7 +117,7 @@ def extract_experience(text):
 
     return float(summary.group(1)) if summary else 0.0
 
-def extract_skills(text):
+def extract_skills(text, search_whole=False):
     with open(SKILLS_FILE, encoding="utf-8") as f:
         skill_dictionary = json.load(f)
 
@@ -143,7 +143,7 @@ def extract_skills(text):
         if re.match(r'^(skills|technical skills)\s*:', lower):
             section_lines.append(stripped.split(":", 1)[1])
 
-    search_text = "\n".join(section_lines) if section_lines else text
+    search_text = text if (search_whole or not section_lines) else "\n".join(section_lines)
     search_text = search_text.lower()
 
     found = []
@@ -157,14 +157,14 @@ def extract_skills(text):
 
     return sorted(set(found))
 
-def extract_resume(path):
+def extract_resume(path, search_whole=False):
     text = Path(path).read_text(encoding="utf-8", errors="ignore")
 
     return {
         "name": extract_name(text),
         "email": normalize_email(text),
         "years_experience": extract_experience(text),
-        "skills": extract_skills(text)
+        "skills": extract_skills(text, search_whole)
     }
 
 def main():

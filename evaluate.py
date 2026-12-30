@@ -74,11 +74,16 @@ def evaluate(labels, predictions, tolerance=0.5):
 def main():
     from extractor import extract_resume
 
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--whole-resume-skills", action="store_true",
+                        help="Experiment: search the whole resume for skills")
+    args = parser.parse_args()
+
     with open("data/labels.json") as f:
         labels = json.load(f)
 
     predictions = {
-        name: extract_resume(Path("data/resumes") / name)
+        name: extract_resume(Path("data/resumes") / name, args.whole_resume_skills)
         for name in labels
     }
 
