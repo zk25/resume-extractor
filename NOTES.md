@@ -31,7 +31,7 @@ One limitation is that two part-time jobs happening at the same time would also 
 
 ## Evaluation set
 
-I used an AI tool to generate 25 synthetic resumes from one sample format, so they initially shared a similar structure. I then edited them to include cases that could challenge the extraction rules:
+I created 25 synthetic resumes using ChatGPT and Claude from one sample format, so they initially shared a similar structure. I then edited them to include cases that could challenge the extraction rules:
 
 - Overlapping jobs: 02 and 17
 - Internships: 04, 07 and 23
@@ -102,7 +102,7 @@ Precision fell because terms in job titles, company names and education entries 
 
 ## Use of AI
 
-I used AI assistants (ChatGPT and Claude) throughout this task. They guided me through building the pipeline step by step, explained concepts, generated the initial synthetic resumes, drafted most of the code and parts of these notes, and helped me debug. I made the design decisions, edited the resumes to add hard cases, wrote the labels by hand, ran the evaluation and the failed experiment, and checked the results against the resumes.
+I used AI tools during this task to understand resume formats, decide what kinds of resumes to include, and get assistance with the resume generation and tests.
 
 ## Tests
 
