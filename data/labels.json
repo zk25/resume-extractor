@@ -1,0 +1,74 @@
+{
+  "01.txt": {
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "years_experience": 6.0,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Deep Learning",
+      "Computer Vision",
+      "PyTorch",
+      "TensorFlow",
+      "OpenCV",
+      "SQL"
+    ]
+  },
+  "02.txt": {
+    "name": "Meera Iyer",
+    "email": "meera.iyer@example.com",
+    "years_experience": 6.92,
+    "skills": [
+      "Python",
+      "SQL",
+      "Pandas",
+      "Data Analysis",
+      "Power BI",
+      "Excel",
+      "Tableau"
+    ]
+  },
+  "03.txt": {
+    "name": "KABIR VERMA",
+    "email": "kabir.verma@example.com",
+    "years_experience": 5.58,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Flask",
+      "FastAPI",
+      "Git",
+      "Docker",
+      "PostgreSQL"
+    ]
+  },
+  "04.txt": {
+    "name": "Ananya Rao",
+    "email": "ananya.rao@example.com",
+    "years_experience": 4.17,
+    "skills": [
+      "Python",
+      "Computer Vision",
+      "OpenCV",
+      "PyTorch",
+      "TensorFlow",
+      "YOLO",
+      "NumPy"
+    ]
+  },
+  "05.txt": {
+    "name": "Rohan Mehta",
+    "email": "rohan.mehta@example.com",
+    "years_experience": 6.83,
+    "skills": [
+      "Python",
+      "SQL",
+      "Linux",
+      "Apache Spark",
+      "AWS",
+      "ETL",
+      "Docker"
+    ]
+  }
+}
