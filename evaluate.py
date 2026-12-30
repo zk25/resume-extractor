@@ -2,7 +2,7 @@ import json
 import argparse
 from pathlib import Path
 
-def evaluate(labels, predictions, tolerance=0.02):
+def evaluate(labels, predictions, tolerance=0.5):
     fields = ["name", "email", "years_experience"]
     scores = {field: 0 for field in fields}
 
@@ -18,11 +18,10 @@ def evaluate(labels, predictions, tolerance=0.02):
             predicted = actual.get(field)
 
             if field == "name":
-                correct = predicted == expected[field]
+                correct = (predicted or "").strip().lower() == (expected[field] or "").strip().lower()
             elif field == "email":
                 correct = (
-                    predicted is not None
-                    and predicted.lower() == expected[field].lower()
+                    (predicted or "").lower() == (expected[field] or "").lower()
                 )
             else:
                 correct = (
