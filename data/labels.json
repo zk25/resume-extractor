@@ -70,5 +70,284 @@
       "ETL",
       "Docker"
     ]
+  },
+  "06.txt": {
+    "name": "Sana Qureshi",
+    "email": "sana.qureshi@example.com",
+    "years_experience": 6.0,
+    "skills": [
+      "Python",
+      "Natural Language Processing",
+      "Machine Learning",
+      "Large Language Models",
+      "Hugging Face",
+      "LangChain",
+      "SQL"
+    ]
+  },
+  "07.txt": {
+    "name": "Dev Patel",
+    "email": "dev.patel@example.com",
+    "years_experience": 7.5,
+    "skills": [
+      "Java",
+      "Python",
+      "SQL",
+      "PostgreSQL",
+      "MongoDB",
+      "GitHub",
+      "Docker",
+      "FastAPI"
+    ]
+  },
+  "08.txt": {
+    "name": "Ishita Sen",
+    "email": "ishita.sen@example.com",
+    "years_experience": 0.0,
+    "skills": [
+      "SQL",
+      "Power BI",
+      "Tableau",
+      "Excel",
+      "Python",
+      "Data Analysis"
+    ]
+  },
+  "09.txt": {
+    "name": "Arjun Nair",
+    "email": "arjun.nair@example.com",
+    "years_experience": 6.0,
+    "skills": [
+      "AWS",
+      "Microsoft Azure",
+      "Linux",
+      "Docker",
+      "Kubernetes",
+      "Python",
+      "Git"
+    ]
+  },
+  "10.txt": {
+    "name": "Tara Mukherjee",
+    "email": "tara.mukherjee@example.com",
+    "years_experience": 6.42,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "SQL"
+    ]
+  },
+  "11.txt": {
+    "name": "Nikhil Joshi",
+    "email": null,
+    "years_experience": 6.92,
+    "skills": [
+      "Python",
+      "Java",
+      "Selenium",
+      "Git",
+      "Linux",
+      "SQL",
+      "JavaScript"
+    ]
+  },
+  "12.txt": {
+    "name": "Priya Menon",
+    "email": "priya.menon+jobs@gmail.com",
+    "years_experience": 6.0,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "Python",
+      "React",
+      "HTML",
+      "CSS",
+      "Node.js",
+      "Git"
+    ]
+  },
+  "13.txt": {
+    "name": "Farhan Ali",
+    "email": "farhan.ali@example.com",
+    "years_experience": 5.0,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-learn",
+      "Pandas",
+      "SQL",
+      "Matplotlib",
+      "XGBoost"
+    ]
+  },
+  "14.txt": {
+    "name": "Neha Kapoor",
+    "email": "neha.kapoor@example.com",
+    "years_experience": 6.83,
+    "skills": [
+      "Kotlin",
+      "Java",
+      "Swift",
+      "Python",
+      "Git",
+      "SQL",
+      "Android"
+    ]
+  },
+  "15.txt": {
+    "name": "Vikram Das",
+    "email": "vikram.das@example.com",
+    "years_experience": 8.0,
+    "skills": [
+      "SQL",
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "Python",
+      "Linux",
+      "AWS"
+    ]
+  },
+  "16.txt": {
+    "name": "Ritika Bose",
+    "email": "ritika.bose@example.com",
+    "years_experience": 4.5,
+    "skills": [
+      "Python",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Neural Networks",
+      "PyTorch",
+      "TensorFlow"
+    ]
+  },
+  "17.txt": {
+    "name": "Aditya Kulkarni",
+    "email": "aditya.kulkarni@example.com",
+    "years_experience": 6.75,
+    "skills": [
+      "SQL",
+      "Python",
+      "ETL",
+      "Apache Spark",
+      "dbt",
+      "AWS",
+      "Git"
+    ]
+  },
+  "18.txt": {
+    "name": "Simran Gill",
+    "email": "simran.gill@example.com",
+    "years_experience": 5.5,
+    "skills": [
+      "SQL",
+      "Python",
+      "Excel",
+      "Tableau",
+      "Power BI",
+      "Data Analysis"
+    ]
+  },
+  "19.txt": {
+    "name": "Karan Malhotra",
+    "email": "karan.malhotra@example.com",
+    "years_experience": 7.0,
+    "skills": [
+      "Linux",
+      "Git",
+      "GitHub",
+      "CI/CD",
+      "Docker",
+      "Kubernetes",
+      "AWS",
+      "Python"
+    ]
+  },
+  "20.txt": {
+    "name": "Ayesha Khan",
+    "email": "ayesha.khan@example.com",
+    "years_experience": 5.92,
+    "skills": [
+      "Python",
+      "SQL",
+      "Tableau",
+      "Power BI",
+      "Pandas",
+      "Excel",
+      "Data Analysis"
+    ]
+  },
+  "21.txt": {
+    "name": "Manav K. Sethi",
+    "email": "manav.sethi@example.com",
+    "years_experience": 6.67,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "Scikit-learn",
+      "XGBoost",
+      "TensorFlow",
+      "SQL",
+      "Docker"
+    ]
+  },
+  "22.txt": {
+    "name": "Diya Chatterjee",
+    "email": "diya.chatterjee@example.com",
+    "years_experience": 6.83,
+    "skills": [
+      "Python",
+      "Linux",
+      "SQL",
+      "JavaScript",
+      "Git",
+      "AWS"
+    ]
+  },
+  "23.txt": {
+    "name": "Siddharth Roy",
+    "email": "siddharth.roy@example.com",
+    "years_experience": 5.0,
+    "skills": [
+      "Python",
+      "OpenCV",
+      "PyTorch",
+      "Computer Vision",
+      "Deep Learning",
+      "NumPy",
+      "Docker"
+    ]
+  },
+  "24.txt": {
+    "name": "Pooja Reddy",
+    "email": "pooja.reddy@example.com",
+    "years_experience": 7.58,
+    "skills": [
+      "SQL",
+      "Excel",
+      "Python",
+      "Power BI",
+      "Tableau",
+      "MySQL"
+    ]
+  },
+  "25.txt": {
+    "name": "Yash Thakur",
+    "email": "yash.thakur@example.com",
+    "years_experience": 5.42,
+    "skills": [
+      "Python",
+      "Natural Language Processing",
+      "NLTK",
+      "spaCy",
+      "Hugging Face",
+      "Large Language Models",
+      "FastAPI",
+      "MATLAB"
+    ]
   }
 }
