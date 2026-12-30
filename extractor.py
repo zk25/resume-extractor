@@ -96,18 +96,19 @@ def extract_experience(text):
 
     if intervals:
         intervals.sort()
-        total = 0
+        total_months = 0
         current_start, current_end = intervals[0]
 
         for start, end in intervals[1:]:
             if start <= current_end:
                 current_end = max(current_end, end)
             else:
-                total += current_end - current_start
-                current_start, current_end = start, end
+                total_months += current_end - current_start
+                current_start = start
+                current_end = end
 
-        total += current_end - current_start
-        return round(total / 12, 2)
+        total_months += current_end - current_start
+        return round(total_months / 12, 2)
 
     summary = re.search(
         r'(\d+(?:\.\d+)?)\+?\s+years?\s+of\s+experience',
