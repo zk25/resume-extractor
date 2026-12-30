@@ -7,10 +7,6 @@ ETL Developer, DataLane Consulting, Apr 2020 – Mar 2022
 Created SQL transformations and maintained scheduled data workflows.
 Part-time Data Tutor, LearnHub, Jan 2021 – Dec 2022
 Taught SQL basics to college students on weekends.
-Part-time Data Tutor, LearnHub, Jan 2021 – Dec 2022
-Taught SQL basics to college students on weekends.
-Part-time Data Tutor, LearnHub, Jan 2021 – Dec 2022
-Taught SQL basics to college students on weekends.
 Analytics Engineer, DataLane Consulting, Apr 2022 – Present
 Builds reusable data models and validates reporting datasets.
 
