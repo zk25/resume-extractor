@@ -49,7 +49,9 @@ def parse_date(value):
 
     match = re.fullmatch(r'([a-z]{3,9})\s+(\d{4})', value)
     if match:
-        month = MONTHS[match.group(1)[:3]]
+        month = MONTHS.get(match.group(1)[:3])
+        if month is None:
+            return None, False
         year = int(match.group(2))
         return year * 12 + month - 1, False
 
@@ -75,7 +77,7 @@ def extract_experience(text):
         for match in matches:
             title = line[:match.start()].lower()
 
-            if "intern" in title:
+            if re.search(r"\bintern(ship)?\b", title):
                 continue
 
             start, start_year_only = parse_date(match.group(1))
