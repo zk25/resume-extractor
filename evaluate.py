@@ -72,18 +72,25 @@ def evaluate(labels, predictions, tolerance=0.5):
         print(f"  Predicted skills: {actual.get('skills', [])}")
 
 def main():
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--labels", default="data/labels.json")
-    parser.add_argument("--predictions", default="predictions.json")
-    args = parser.parse_args()
+    from extractor import extract_resume
 
-    with open(args.labels) as f:
+    with open("data/labels.json") as f:
         labels = json.load(f)
 
-    with open(args.predictions) as f:
-        predictions = json.load(f)
+    predictions = {
+        name: extract_resume(Path("data/resumes") / name)
+        for name in labels
+    }
 
-    evaluate(labels, predictions)
+    dev = {k: v for k, v in labels.items() if int(k[:2]) <= 15}
+    test = {k: v for k, v in labels.items() if int(k[:2]) > 15}
+
+    if dev:
+        print("\n##### DEV SET (01-15) #####")
+        evaluate(dev, predictions)
+    if test:
+        print("\n##### TEST SET (16-25) #####")
+        evaluate(test, predictions)
 
 if __name__ == "__main__":
     main()
