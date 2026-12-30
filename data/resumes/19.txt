@@ -4,12 +4,11 @@ karan.malhotra@example.com | +91 98400 56565
 Experience
 
 DevOps Associate, BuildFlow Systems, Jan 2020 – Oct 2021
-Supported build pipelines and assisted with application deployments.
+Supported build pipelines on Linux servers and assisted with deployments using Git and GitHub.
 DevOps Engineer, ReleaseBridge, Nov 2021 – Present
-Maintains CI/CD workflows and manages container-based development environments.
+Maintains CI/CD workflows and manages Docker and Kubernetes environments on AWS with Python scripts.
 
 Education
 
 B.Tech in Computer Engineering, Summit Institute, 2019
 
-Skills: Linux, Docker, Kubernetes, AWS, Python, Git, GitHub

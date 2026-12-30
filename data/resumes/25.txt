@@ -12,4 +12,12 @@ Education
 
 B.Tech in Computer Science, Silver Oak Institute, 2021
 
-Skills: Python, NLP, NLTK, spaCy, Hugging Face, Large Language Models, FastAPI
+Tools & Technologies
+- Python
+- NLP
+- NLTK
+- spaCy
+- Hugging Face
+- Large Language Models
+- FastAPI
+- MATLAB

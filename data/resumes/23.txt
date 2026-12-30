@@ -3,9 +3,11 @@ siddharth.roy@example.com | +91 98800 90909
 
 Experience
 
-Computer Vision Developer, ImageAxis, Jan 2022 – Sep 2023
+Computer Vision Intern, ImageAxis, 2021 – 2022
+Labelled images and tested detection models.
+Computer Vision Developer, ImageAxis, 2022 – 2023
 Prepared image datasets and developed models for defect detection.
-Computer Vision Engineer, InspectAI, Oct 2023 – Present
+Computer Vision Engineer, InspectAI, 2023 – Present
 Optimizes inference pipelines and deploys vision models for industrial inspection.
 
 Education
